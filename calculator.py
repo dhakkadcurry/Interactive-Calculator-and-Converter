@@ -11,35 +11,39 @@ def read_number(prompt):
     except ValueError:
         print("Please enter a number , like 13 , 6.9 .")
         return "ValueError"
-
+#addition
 def add(n1, n2 ):
     return n1+n2
-
+#subtraction 
 def sub(n1,n2):
     return n1-n2
-
+#Multiplication
 def multiply(n1,n2):
     return n1*n2
-
+#Division
 def divide(n1,n2):
     try:
         return n1/n2
     except ZeroDivisionError :
         print("Division by Zero \'0\' not possible .")
 
+#conversion from
+#Kilometer to mile
 def km_to_mile(km):
     return km*const["mile"]
-
+#Mile to Kilometer
 def mile_to_km(mile):
     return mile/const["mile"]
-
+#Kilogram to Pound
 def kg_to_pound(kg):
     return kg*const["pound"]
+#Pound to Kilogram
 def pound_to_kg(pound):
     return pound/const["pound"]
-
+#Celsius to Farhenite
 def cel_to_far(cel):
     return cel*1.8 +32
+#Farhenhite to Celsius
 def far_to_cel(far):
     return far*5/9 -32
 
